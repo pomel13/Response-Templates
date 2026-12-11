@@ -4,6 +4,25 @@
 
 Приложение работает локально в браузере. В проекте нет сборки, сервера и внешних библиотек: для запуска достаточно открыть файл `templates.html`.
 
+## Демонстрация
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/gifs/gif1.gif" alt="Демонстрация работы приложения 1" width="320"></td>
+    <td align="center"><img src="assets/gifs/gif2.gif" alt="Демонстрация работы приложения 2" width="320"></td>
+  </tr>
+</table>
+
+## Скриншоты
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/sreenshots/main.png" alt="Главное окно" width="260"><br><sub>Главное окно</sub></td>
+    <td align="center"><img src="assets/sreenshots/fields.png" alt="Шаблон с полями" width="260"><br><sub>Шаблон с полями</sub></td>
+    <td align="center"><img src="assets/sreenshots/edit-mode.png" alt="Режим редактирования" width="260"><br><sub>Режим редактирования</sub></td>
+  </tr>
+</table>
+
 ## Технологии
 
 **Основной стек:**
@@ -131,6 +150,25 @@
 I made this app to keep recurring replies in one place instead of rebuilding the same message every time. A template can be copied as-is or filled in with changing values such as a ticket number, a value from a database, or logs.
 
 The app runs locally in a browser. There is no build step, server, or external library: open `templates.html` to use it.
+
+## Demo
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/gifs/gif1.gif" alt="Demo of the app 1" width="320"></td>
+    <td align="center"><img src="assets/gifs/gif2.gif" alt="Demo of the app 2" width="320"></td>
+  </tr>
+</table>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/sreenshots/main.png" alt="Main window" width="260"><br><sub>Main window</sub></td>
+    <td align="center"><img src="assets/sreenshots/fields.png" alt="Template with fields" width="260"><br><sub>Template with fields</sub></td>
+    <td align="center"><img src="assets/sreenshots/edit-mode.png" alt="Edit mode" width="260"><br><sub>Edit mode</sub></td>
+  </tr>
+</table>
 
 ## Technologies
 
