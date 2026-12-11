@@ -4,6 +4,30 @@
 
 Приложение работает локально в браузере. В проекте нет сборки, сервера и внешних библиотек: для запуска достаточно открыть файл `templates.html`.
 
+## Технологии
+
+**Основной стек:**
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+
+**Web API:**
+- DOM API
+- LocalStorage API
+- Web Animations API
+- Clipboard API
+- File API
+- ResizeObserver API
+- Pointer Events API
+
+**Дополнительно:**
+- SVG
+- CSS Animations & Transitions
+- Canvas 2D API
+
+Приложение не использует сторонние библиотеки и фреймворки.
+Вся логика, стили и разметка находятся в одном HTML-файле.
+
 ## Возможности
 
 ### Шаблоны и категории
