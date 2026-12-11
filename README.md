@@ -132,6 +132,31 @@ I made this app to keep recurring replies in one place instead of rebuilding the
 
 The app runs locally in a browser. There is no build step, server, or external library: open `templates.html` to use it.
 
+## Technologies
+
+**Core Stack:**
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+
+**Web APIs:**
+- DOM API
+- LocalStorage API
+- Web Animations API
+- Clipboard API
+- File API
+- Blob API
+- URL API
+- ResizeObserver API
+- Pointer Events API
+- Canvas 2D API
+
+**Additional Technologies:**
+- SVG
+- CSS Animations & Transitions
+
+The application uses no third-party libraries or frameworks. All markup, styles, and application logic are contained in a single HTML file.
+
 ## Features
 
 ### Templates and categories
